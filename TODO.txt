@@ -1,0 +1,7 @@
+⚠️ Missing but important:
+
+Token refresh endpoint (tokens expire in 24hrs - users shouldn't have to re-login)
+Password validation (strength requirements)
+Email uniqueness validation (return better error messages)
+Get current user endpoint (GET /api/auth/me) - frontend needs this to check if token is still valid
+Logout (optional with JWT, but nice to have for token blacklisting)
